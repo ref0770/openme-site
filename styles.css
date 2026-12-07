@@ -1818,3 +1818,6 @@ body.nav-open .mobile-call-bar{display:none !important}
 .landing-copy a:hover,.landing-copy a:focus-visible,.text-link:hover,.text-link:focus-visible{color:var(--gold-2)}
 /* a11y: visible keyboard focus on FAQ questions (outline:none above hid it); keyboard-only, no change for mouse/touch */
 .faq summary:focus-visible{outline:2px solid rgba(72,197,255,0.9);outline-offset:4px;border-radius:6px}
+
+/* header nav: keep one row on desktop with the extra menu item */
+@media(min-width:1025px){.main-nav ul{flex-wrap:nowrap;gap:12px}.main-nav a{font-size:.88rem;white-space:nowrap}.header-contacts{flex-shrink:0;white-space:nowrap}.header-inner{gap:12px}}
